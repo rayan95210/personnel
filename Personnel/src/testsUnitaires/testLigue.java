@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 
 import personnel.*;
 
-class testLigue 
+public class testLigue 
 {
 	GestionPersonnel gestionPersonnel = GestionPersonnel.getGestionPersonnel();
 	
@@ -69,6 +69,6 @@ class testLigue
 		employe.remove();
 		
 	
-		assertNull(ligue.getAdministrateur());
+		assertEquals(gestionPersonnel.getRoot(), ligue.getAdministrateur());
 	}
 }
